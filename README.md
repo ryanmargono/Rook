@@ -1,6 +1,8 @@
 <h1 align="center">
-  <a href="https://orca.dev"><img src="resources/build/icon.png" alt="Orca" width="64" valign="middle" /></a> Orca
+  <img src="resources/rook/icon.svg" alt="Rook" width="128" /><br />Rook
 </h1>
+
+<p align="center">Rook is a fork of <a href="https://github.com/stablyai/orca">Orca</a>. The text below is Orca's own.</p>
 
 <p align="center">
   <a href="https://github.com/stablyai/orca"><img src="https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C" alt="GitHub stars" /></a>
